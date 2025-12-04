@@ -72,7 +72,3 @@ O projeto valida que o Apache Iceberg é uma ferramenta fundamental para a const
 * **Confiabilidade** com Transações ACID.
 * **Governança** com Time Travel e Snapshots.
 * **Agilidade** com Schema Evolution.
-
----
-
-*Gostaria de um passo a passo mais detalhado de alguma das etapas?*
