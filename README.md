@@ -1,4 +1,4 @@
-## 🇧🇷 Pipeline de Dados Transacional com Apache Iceberg (Data Lakehouse)
+## Pipeline de Dados Transacional com Apache Iceberg (Data Lakehouse)
 
 Este projeto demonstra a construção de um **Data Lakehouse** moderno e governado utilizando o **Apache Iceberg**, focado em resolver os desafios de confiabilidade e governança de dados em Data Lakes tradicionais.
 
